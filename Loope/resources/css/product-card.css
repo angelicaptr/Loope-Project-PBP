@@ -1,0 +1,164 @@
+/* File: resources/css/product-card.css */
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Gambar produk --- */
+.product-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background-color: #f9f9f9;
+    flex-shrink: 0; 
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.no-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    color: #aaa;
+    text-align: center;
+}
+
+.category-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #d63384;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* --- Info produk --- */
+.product-info {
+    padding: 16px;
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column; 
+}
+
+.product-info h3 {
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+    line-height: 1.4;
+    flex-grow: 1; 
+}
+
+.price {
+    font-size: 20px;
+    color: #d63384;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.stock {
+    font-size: 14px;
+    color: #666;
+    margin-top: 8px;
+}
+
+.stock .available {
+    color: #22c55e; 
+    font-weight: 600;
+}
+
+.stock .unavailable {
+    color: #ef4444; 
+    font-weight: 600;
+}
+
+/* --- Tombol Aksi --- */
+.product-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Tombol 1: Detail */
+.btn-detail {
+    background-color: #ca538f;
+    color: white;
+}
+
+.btn-detail:hover {
+    background-color: #e15f99;
+}
+
+/* Tombol 2: Tambah Keranjang */
+.btn-add {
+    background-color: transparent;
+    border: 1px solid #e15f99;
+    color: #e15f99;
+}
+
+.btn-add:hover {
+    background-color: #d63384;
+    color: white;
+}
+
+/* Tombol 3: Login */
+.btn-login {
+    background-color: #fff;
+    color: #4b5563;
+    border: 1px solid #d1d5db;
+}
+
+.btn-login:hover {
+    background-color: #f3f4f6;
+    border-color: #9ca3af;
+}
+
+.out-of-stock {
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: #f3f4f6;
+    color: #9ca3af;
+    cursor: not-allowed;
+}
